@@ -45,6 +45,14 @@ create only the missing Kentik-managed checks in Forward.
    npm run dashboard:serve
    ```
 
+   Open the dashboard at `http://127.0.0.1:<port>` or `http://localhost:<port>`.
+   The server refuses other host names, including through a reverse proxy. Its
+   buttons work from that page. A script that posts to `/api/forward-import` must
+   send an `Origin` header matching the address it calls and the
+   `application/json` content type; use `npm run forward:import` for scripted
+   imports. These checks stop web pages, not other programs or users on the same
+   machine.
+
 6. Dry-run Forward reconciliation:
 
    ```bash

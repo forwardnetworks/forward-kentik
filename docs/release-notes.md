@@ -2,6 +2,43 @@
 
 ## Unreleased
 
+## v0.2.0
+
+The source is TypeScript that Node runs directly, in a hexagonal layout. The
+operator interface is unchanged: npm script names, command-line flags,
+environment variables, artifact names, schema versions and exit codes are the
+same, and dry run stays the default.
+
+### Operator changes in 0.2.0
+
+- Direct script paths changed from `.mjs` to `.ts`: run
+  `node scripts/forward-import-package.ts` where you ran
+  `node scripts/forward-import-package.mjs`, and the same for every other
+  script, or use the npm scripts, which did not change. No `.mjs` shims remain.
+  The systemd unit and the Kubernetes CronJob templates name the `.ts` paths.
+- Node.js 24.12 or later on the Node 24 line is required (`>=24.12.0 <25.0.0`),
+  for type stripping without a build step.
+- CI also runs `npm run typecheck` (`tsc --noEmit` in strict mode).
+- `typescript`, `@types/node` and `typescript-eslint` are new development
+  dependencies. There are still no runtime dependencies.
+- A script that posts to the dashboard's `/api/forward-import` must now send an
+  `Origin` header matching the address it calls (for example
+  `http://127.0.0.1:4173`) and the `application/json` content type, with
+  `apply` as a boolean. `npm run forward:import` remains the scripted way to
+  import.
+
+### Security
+
+- The local dashboard server no longer lets another web site start an import. It
+  answers only requests addressed to `127.0.0.1` or `localhost`, starts an
+  import only for JSON requests from its own page, applies only when `apply` is
+  `true`, and cannot be framed. A request from a web page could previously apply
+  checks to Forward.
+- A malformed request address or `Host` header no longer stops the dashboard
+  server.
+- These checks stop web pages. They do not stop another program or user on the
+  same machine, which can set any header.
+
 ### Added
 
 - Public quick start, documentation index, architecture, and support policy.

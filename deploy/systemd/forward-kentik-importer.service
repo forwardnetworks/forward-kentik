@@ -10,7 +10,7 @@ User=forward-kentik
 Group=forward-kentik
 WorkingDirectory=/opt/forward-kentik
 EnvironmentFile=/etc/forward-kentik/forward-kentik.env
-ExecStart=/usr/bin/env node scripts/forward-import-package.mjs \
+ExecStart=/usr/bin/env node scripts/forward-import-package.ts \
   --package-url ${FORWARD_KENTIK_PACKAGE_URL} \
   --report ${FORWARD_KENTIK_REPORT_PATH} \
   --metrics ${FORWARD_KENTIK_METRICS_PATH} \

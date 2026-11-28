@@ -21,7 +21,7 @@ spec:
                     name: forward-kentik-importer
               command:
                 - node
-                - scripts/forward-import-package.mjs
+                - scripts/forward-import-package.ts
                 - --package-url
                 - "$(FORWARD_KENTIK_PACKAGE_URL)"
                 - --report

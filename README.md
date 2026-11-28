@@ -12,7 +12,7 @@ This repository is a field integration, not an officially supported Forward
 product integration. It is intended for repeatable customer demos, presales
 validation, and integration prototyping.
 
-> **Release channel:** `v0.1.3` field preview for controlled evaluation and
+> **Release channel:** `v0.2.0` field preview for controlled evaluation and
 > non-production use. The current release includes checksums, detached
 > signatures, and a GitHub archive attestation. Releases built from current
 > `main` also publish a checksummed CycloneDX SBOM and attest every artifact.
@@ -53,18 +53,18 @@ npm run dashboard:serve
 
 ## Shape
 
-- Kentik live API smoke: `scripts/kentik-live-smoke.mjs`
-- Kentik portal demo seed: `scripts/seed-kentik-demo-data.mjs`
-- Offline export workflow: `scripts/kentik-export.mjs`
-- Exposure-style dashboard: `scripts/build-dashboard.mjs`, `scripts/serve-dashboard.mjs`
-- Forward create-missing-only importer: `scripts/forward-import-package.mjs`
-- Forward device map template: `scripts/forward-location-map-template.mjs`
-- Normalized flow model: `src/normalize.mjs`
-- Forward package generation: `src/forward-package.mjs`
-- Forward location mapping: `src/location-map.mjs`
-- Kentik API client/config: `src/kentik-client.mjs`, `src/config.mjs`
+- Kentik live API smoke: `scripts/kentik-live-smoke.ts`
+- Kentik portal demo seed: `scripts/seed-kentik-demo-data.ts`
+- Offline export workflow: `scripts/kentik-export.ts`
+- Exposure-style dashboard: `scripts/build-dashboard.ts`, `scripts/serve-dashboard.ts`
+- Forward create-missing-only importer: `scripts/forward-import-package.ts`
+- Forward device map template: `scripts/forward-location-map-template.ts`
+- Normalized flow model: `src/domain/flow.ts`
+- Forward package generation: `src/domain/intent-package.ts`
+- Forward location mapping: `src/domain/location-map.ts`
+- Kentik API client/config: `src/adapters/secondary/kentik-http.ts`, `src/domain/kentik-auth.ts`
 - Demo fixture: `fixtures/kentik-topxdata.demo.json`
-- Harness smoke: `scripts/workflow-smoke.mjs`
+- Harness smoke: `scripts/workflow-smoke.ts`
 
 ## Current Flow
 
@@ -178,7 +178,7 @@ Use an operator-owned directory, verify every checksum, and verify the archive
 attestation before installing dependencies:
 
 ```bash
-export RELEASE_TAG=v0.1.3
+export RELEASE_TAG=v0.2.0
 mkdir -p "forward-kentik-${RELEASE_TAG}"
 cd "forward-kentik-${RELEASE_TAG}"
 

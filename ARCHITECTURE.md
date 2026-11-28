@@ -29,18 +29,38 @@ claim that observed traffic is correct business intent.
 
 ## Components
 
-1. `src/kentik-client.mjs` and `src/kentik-portal-client.mjs` obtain live or
+1. `src/adapters/secondary/kentik-http.ts` and `src/adapters/secondary/kentik-portal-http.ts` obtain live or
    sanitized demo evidence.
-2. `src/normalize.mjs` converts provider fields into a provider-neutral flow
+2. `src/domain/flow.ts` converts provider fields into a provider-neutral flow
    schema.
-3. `src/location-map.mjs` applies reviewed Forward location mappings.
-4. `src/forward-package.mjs` creates deterministic candidate checks, a manifest,
+3. `src/domain/location-map.ts` applies reviewed Forward location mappings.
+4. `src/domain/intent-package.ts` creates deterministic candidate checks, a manifest,
    and review reports.
-5. `scripts/forward-import-package.mjs` validates integrity, resolves the latest
+5. `scripts/forward-import-package.ts` validates integrity, resolves the latest
    processed snapshot, dry-runs reconciliation, and applies only explicitly
    allowed mutations.
-6. `src/dashboard.mjs` renders bounded evidence and reconciliation summaries;
+   Its rules are in `src/domain/package-policy.ts` and
+   `src/domain/reconciliation.ts`, the run in `src/usecases/import-package.ts`,
+   and the Forward HTTP client in `src/adapters/secondary/forward-http.ts`.
+6. `src/domain/dashboard-view.ts` renders bounded evidence and reconciliation summaries;
    it is not a source of truth or a credential store.
+
+## Layout
+
+The source is TypeScript that Node runs directly, with no build step, in a
+hexagonal layout:
+
+- `src/domain/`: pure rules. No file, network, process, environment, timer or
+  clock access; time, run IDs and file contents are arguments. The only
+  imports from outside the domain are `node:crypto` and `node:zlib`.
+- `src/ports/`: the interfaces between layers, importing only domain types.
+- `src/usecases/`: the application, composed from the domain and the ports.
+- `src/adapters/primary/`: the command lines and the local HTTP servers.
+- `src/adapters/secondary/`: Kentik, Forward, files, package URLs,
+  signatures, processes, schemas, the clock and the environment.
+- `scripts/*.ts`: the entry points, which only wire adapters to use cases.
+
+`test/architecture.test.ts` and `test/domain-purity.test.ts` enforce these rules.
 
 ## Write Safety
 
