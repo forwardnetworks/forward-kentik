@@ -1,6 +1,6 @@
 # Contributing
 
-This repository is a public Forward field integration. Contributions should keep
+This repository is a public Forward Labs integration. Contributions should keep
 the workflow safe for presales and customer review.
 
 ## Before Opening a PR

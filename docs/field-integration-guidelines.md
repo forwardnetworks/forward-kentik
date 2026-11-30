@@ -1,8 +1,8 @@
-# Field Integration Guidelines
+# Forward Labs Integration Guidelines
 
 ## Positioning
 
-Call this project a "Forward field integration".
+Call this project a "Forward Labs integration".
 
 Do not call it:
 

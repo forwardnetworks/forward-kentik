@@ -18,5 +18,5 @@ generated artifacts before sharing them outside the customer environment.
 
 ## Supported Use
 
-This project is a Forward field integration and reference implementation. It is
+This project is a Forward Labs integration and reference implementation. It is
 not an officially supported Forward product integration.

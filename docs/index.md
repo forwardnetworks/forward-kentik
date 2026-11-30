@@ -8,7 +8,7 @@
   boundary.
 - [Forward ingest contract](forward-ingest-contract.md): generated package and
   intent-check shape.
-- [Field integration guidelines](field-integration-guidelines.md): public
+- [Forward Labs integration guidelines](field-integration-guidelines.md): public
   positioning, branding, and support boundary.
 
 ## Evaluate and Operate

@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest a field integration enhancement.
+description: Suggest a Forward Labs integration enhancement.
 title: "[Feature]: "
 labels: ["enhancement"]
 body:
@@ -41,5 +41,5 @@ body:
     attributes:
       label: Scope
       options:
-        - label: This keeps the project positioned as a Forward field integration, not a product integration.
+        - label: This keeps the project positioned as a Forward Labs integration, not a product integration.
           required: true

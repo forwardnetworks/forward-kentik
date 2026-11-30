@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a reproducible problem in the field integration.
+description: Report a reproducible problem in this Forward Labs integration.
 title: "[Bug]: "
 labels: ["bug"]
 body:

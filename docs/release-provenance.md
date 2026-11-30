@@ -1,6 +1,6 @@
 # Release Provenance
 
-Use release artifacts when handing this field integration to a customer or a
+Use release artifacts when handing this Forward Labs integration to a customer or a
 Forward operator who will run it from a controlled environment.
 
 ## Local Release Package

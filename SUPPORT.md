@@ -4,7 +4,7 @@
 
 The latest `0.x` release is intended for controlled demonstrations,
 non-production evaluation, and integration prototyping. This repository is a
-Forward field integration, not an officially supported Forward product.
+Forward Labs integration, not an officially supported Forward product.
 
 Field-preview help covers release verification, fixture-backed evaluation,
 Kentik query compatibility, Forward dry-run behavior, location mapping, and the
