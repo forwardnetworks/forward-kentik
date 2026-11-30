@@ -1,6 +1,6 @@
 # Agent Map
 
-This repository is a Forward field integration for turning Kentik flow evidence
+This repository is a Forward Labs integration for turning Kentik flow evidence
 into Forward intent-check import packages.
 
 Use this file as the map. Keep detailed decisions in `docs/` and executable

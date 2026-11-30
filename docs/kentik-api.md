@@ -44,7 +44,7 @@ this API shape, `device_name` is sent as a comma-delimited string.
 
 ## API vs ktranslate / Firehose
 
-Use the Kentik Query API as the primary source for this field integration.
+Use the Kentik Query API as the primary source for this Forward Labs integration.
 
 Kentik's integrations page positions ktranslate mainly as a way to move
 Kentik-enriched data into APM, operations, database, and SIEM platforms. Kentik

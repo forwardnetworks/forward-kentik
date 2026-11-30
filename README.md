@@ -1,3 +1,10 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/forward-labs.svg">
+    <img src="docs/brand/forward-labs-light.svg" alt="Forward Labs" width="260">
+  </picture>
+</p>
+
 # Forward Integration for Kentik
 
 [![CI](https://img.shields.io/github/actions/workflow/status/forwardnetworks/forward-kentik/ci.yml?branch=main&label=ci)](https://github.com/forwardnetworks/forward-kentik/blob/main/.github/workflows/ci.yml)
@@ -5,10 +12,10 @@
 [![Node.js 24](https://img.shields.io/badge/Node.js-24-339933?logo=nodedotjs&logoColor=white)](.node-version)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Forward Integration for Kentik is a Forward field integration for turning
+Forward Integration for Kentik is a Forward Labs integration for turning
 Kentik flow evidence into Forward intent-check import packages.
 
-This repository is a field integration, not an officially supported Forward
+This repository is a Forward Labs integration, not an officially supported Forward
 product integration. It is intended for repeatable customer demos, presales
 validation, and integration prototyping.
 
@@ -281,7 +288,7 @@ The seeded portal-dashboard fixture is synthetic demo evidence. It is useful for
 developing and demonstrating the workflow, not for claiming observed production
 traffic.
 
-This is a Forward field integration, not an officially supported Forward
+This is a Forward Labs integration, not an officially supported Forward
 product integration.
 
 See [SUPPORT.md](SUPPORT.md) for the field-preview support boundary and

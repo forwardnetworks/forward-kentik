@@ -72,6 +72,6 @@ exists.
 
 Forward Data Connectors bring external data into NQE. They are useful if a demo
 or customer workflow wants to query `observed-flows.json` from NQE, but they do
-not create intent checks. This field integration therefore treats Data Connector
+not create intent checks. This Forward Labs integration therefore treats Data Connector
 configuration as optional, secondary evidence visibility rather than the main
 ingest workflow.

@@ -1,6 +1,6 @@
 # Production Hardening
 
-This repository remains a Forward field integration, not an officially
+This repository remains a Forward Labs integration, not an officially
 supported Forward product integration. Use this checklist before wider
 customer use.
 
@@ -46,5 +46,5 @@ customer use.
 - Published container image and image provenance if scheduled import is approved
   and an image is the selected runtime.
 - Centralized metrics/log shipping from importer reports.
-- A supported compatibility and upgrade program if this field integration is
+- A supported compatibility and upgrade program if this Forward Labs integration is
   promoted to a production product.

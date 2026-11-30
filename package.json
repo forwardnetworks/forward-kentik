@@ -1,7 +1,7 @@
 {
   "name": "forward-kentik",
   "version": "0.2.0",
-  "description": "Forward field integration for turning Kentik flow evidence into Forward intent-check packages",
+  "description": "Forward Labs integration for turning Kentik flow evidence into Forward intent-check packages",
   "type": "module",
   "repository": {
     "type": "git",
